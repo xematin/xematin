@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-27 11:07Z",
+ "generated": "2026-12-28 12:59Z",
  "user": "xematin",
  "since": "2022",
- "repos_total": 9,
- "repos_own": 4,
+ "repos_total": 11,
+ "repos_own": 6,
  "weeks": [
   [
    "2025-12-28",
@@ -215,29 +215,29 @@
   ],
   [
    "2026-12-27",
-   0
+   9
   ]
  ],
  "languages": [
+  [
+   "TypeScript",
+   609816
+  ],
   [
    "Python",
    109564
   ],
   [
    "JavaScript",
-   56456
+   59379
   ],
   [
    "HTML",
-   35840
+   41294
   ],
   [
    "CSS",
-   10419
-  ],
-  [
-   "TypeScript",
-   7081
+   32429
   ],
   [
    "Dockerfile",
