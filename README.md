@@ -10,7 +10,7 @@
 
 <img src="assets/stack.svg?v=d833364d" width="100%" alt="Stack schematic — languages, frameworks, infrastructure, automation">
 
-<img src="assets/signal.svg?v=1691d82b" width="100%" alt="Contribution activity over 53 weeks, and language mix across 5 source repositories">
+<img src="assets/signal.svg?v=0a074f8d" width="100%" alt="Contribution activity over 53 weeks, and language mix across 5 source repositories">
 
 <div align="center"><sub>
 Self-hosted SVG, redrawn daily by <a href="https://github.com/xematin/xematin/actions">GitHub Actions</a>
